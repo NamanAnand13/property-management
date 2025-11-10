@@ -45,8 +45,6 @@ public class PropertyServiceImpl implements PropertyService {
             PropertyEntity propertyEntity = property.get();
             propertyEntity.setTitle(propertyDTO.getTitle());
             propertyEntity.setDescription(propertyDTO.getDescription());
-            propertyEntity.setOwnerEmail(propertyDTO.getOwnerEmail());
-            propertyEntity.setOwnerName(propertyDTO.getOwnerName());
             propertyEntity.setPrice(propertyDTO.getPrice());
             propertyEntity.setAddress(propertyDTO.getAddress());
             dto = propertyConverter.convertEntitytoDTO(propertyEntity);

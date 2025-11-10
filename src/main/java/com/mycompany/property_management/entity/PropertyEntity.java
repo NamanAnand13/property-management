@@ -17,9 +17,6 @@ public class PropertyEntity {
     @Column(name = "Property_Title", nullable = false)
     private String title;
     private String description;
-    private String ownerName;
-    @Column(name = "Email", nullable = false)
-    private String ownerEmail;
     private Double price;
     private String address;
 }
